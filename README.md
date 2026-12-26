@@ -2,10 +2,11 @@
 
 ![项目横幅](assets/banner.svg)
 
-SLE / cfRNA 毕业设计的学习、分析实践与工作记录。这里按用途整理已有资料，通用知识笔记另见 [learning-notes](https://github.com/l15998118745/learning-notes)（访问需具备相应权限）。
+SLE / cfRNA 与 RNA LLM 毕业设计的学习、分析实践与工作记录。这里按用途整理已有资料，通用知识笔记另见 [learning-notes](https://github.com/l15998118745/learning-notes)（访问需具备相应权限）。
 
 ## 从这里开始
 
+- RNA LLM 的 [12.13–12.26 双周进展](project/records/2026-12-13_to_12-26_RNA-LLM.md) 与 [Cancer373、Gut 分析脚本](workflows/04-rna-llm/README.md)。
 - 查看完整分析叙述：[11.24 去重后 QC、PCA 与差异分析报告](reports/analysis/11.24%20%E5%8E%BB%E9%87%8D%E5%90%8EQC_PCA_%E5%B7%AE%E5%BC%82%E5%88%86%E6%9E%90%E5%85%A8%E6%B5%81%E7%A8%8B%E6%8A%A5%E5%91%8A.md)。
 - 了解项目背景：[课题记录与指导](project/README.md)。
 - 查找配套代码：[分析流程与脚本快照](workflows/README.md)。
@@ -17,8 +18,8 @@ SLE / cfRNA 毕业设计的学习、分析实践与工作记录。这里按用�
 | --- | --- |
 | [`notes/`：基础与方法笔记](notes/README.md) | Markdown、Linux / GTF、Docker / 集群 / VS Code、生物信息学入门及 PCA。 |
 | [`exercises/`：练习与配套文件](exercises/README.md) | Linux Bash 作业与原有输出示例，按原日期成组保存。 |
-| [`project/`：课题记录与指导](project/README.md) | SLE 项目启动记录、样本批次信息及导师建议。 |
-| [`workflows/`：分析流程与脚本快照](workflows/README.md) | 按质控与 PCA → 差异表达 → 功能富集归类，保留原日期与配套文件。 |
+| [`project/`：课题记录与指导](project/README.md) | SLE 项目记录、导师建议和 RNA LLM 双周进展。 |
+| [`workflows/`：分析流程与脚本快照](workflows/README.md) | 质控与 PCA、差异表达、功能富集及 RNA LLM 验证流程。 |
 | [`reports/`：分析报告与汇报](reports/README.md) | 11.24 全流程报告和 11.13 工作进展幻灯片。 |
 | [`archive/`：历史归档](archive/README.md) | 原来标记“可能有误”的 baseline-only 脚本及其原有缓存文件。 |
 | [`assets/`：展示资源](assets/README.md) | README 使用的横幅。 |
@@ -30,6 +31,7 @@ SLE / cfRNA 毕业设计的学习、分析实践与工作记录。这里按用�
 3. `workflows/02-differential-expression/`：11.08 数据清洗及 DESeq2。
 4. `workflows/03-functional-enrichment/`：11.09 GO / KEGG 富集、绘图与报告脚本。
 5. `reports/`：阶段汇报及 11.24 全流程总结。
+6. `workflows/04-rna-llm/`：12.15 至 12.24 的 Cancer373 内部验证、Gut 外部验证与补充序列对照。
 
 日期代表历史学习或分析阶段；较早脚本不能直接视作 11.24 报告的完整实现。标记“可能有误”的 11.10 baseline-only 版本见 [历史归档](archive/README.md)。
 
